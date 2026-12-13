@@ -1039,6 +1039,174 @@
       ],
       "sources": [],
       "verified": null
+    },
+    {
+      "id": "amazon-prime-visa",
+      "name": "Amazon Prime Visa",
+      "issuer": "Chase",
+      "network": "Visa",
+      "annual_fee": 0,
+      "points_value_cpp": 1,
+      "foreign_fee_pct": 0,
+      "reward_unit": "cash",
+      "aliases": [
+        "prime visa",
+        "amazon visa",
+        "amazon prime rewards visa",
+        "amazon prime card"
+      ],
+      "earn": {
+        "online": {
+          "rate": 5,
+          "note": "Amazon.com and Whole Foods, with an eligible Prime membership"
+        },
+        "dining": {
+          "rate": 2
+        },
+        "gas": {
+          "rate": 2
+        },
+        "transit": {
+          "rate": 2
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee on purchases made abroad or in foreign currency.",
+          "strength": 4
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase protection and extended warranty",
+          "detail": "Covers new purchases against damage or theft and extends eligible warranties. Check the Guide to Benefits for limits and time windows.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "online",
+          "text": "Use it for Amazon and Whole Foods purchases (5% back with Prime), and for gas, restaurants and transit (2%)."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "capital-one-quicksilver",
+      "name": "Capital One Quicksilver",
+      "issuer": "Capital One",
+      "network": "Mastercard",
+      "annual_fee": 0,
+      "points_value_cpp": 1,
+      "foreign_fee_pct": 0,
+      "reward_unit": "cash",
+      "aliases": [
+        "quicksilver",
+        "quicksilver cash rewards",
+        "capital one quicksilver cash rewards"
+      ],
+      "earn": {
+        "hotels_portal": {
+          "rate": 5,
+          "note": "via Capital One Travel"
+        },
+        "car_rental_portal": {
+          "rate": 5,
+          "note": "via Capital One Travel"
+        },
+        "other": {
+          "rate": 1.5
+        }
+      },
+      "benefits": [
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee on purchases made abroad or in foreign currency.",
+          "strength": 4
+        },
+        {
+          "category": "extended_warranty",
+          "title": "Extended warranty",
+          "detail": "Extends eligible manufacturer warranties. Check the Guide to Benefits for terms.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "other",
+          "text": "A flat 1.5% on everything with no annual fee and no foreign fee, so it is a good default when no other card has a bonus."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "capital-one-savorone",
+      "name": "Capital One SavorOne",
+      "issuer": "Capital One",
+      "network": "Mastercard",
+      "annual_fee": 0,
+      "points_value_cpp": 1,
+      "foreign_fee_pct": 0,
+      "reward_unit": "cash",
+      "aliases": [
+        "savorone",
+        "savor one",
+        "capital one savor one",
+        "savor"
+      ],
+      "earn": {
+        "dining": {
+          "rate": 3
+        },
+        "groceries": {
+          "rate": 3,
+          "note": "grocery stores; excludes superstores like Walmart and Target"
+        },
+        "streaming": {
+          "rate": 3,
+          "note": "popular streaming services"
+        },
+        "hotels_portal": {
+          "rate": 5,
+          "note": "via Capital One Travel"
+        },
+        "car_rental_portal": {
+          "rate": 5,
+          "note": "via Capital One Travel"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee on purchases made abroad or in foreign currency.",
+          "strength": 4
+        },
+        {
+          "category": "extended_warranty",
+          "title": "Extended warranty",
+          "detail": "Extends eligible manufacturer warranties. Check the Guide to Benefits for terms.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "dining",
+          "text": "Use it for restaurants, grocery stores and streaming (3% back), and abroad since it has no foreign fee."
+        }
+      ],
+      "sources": [],
+      "verified": null
     }
   ]
 }

@@ -68,3 +68,10 @@ test("OCR text identifies the card, keeps ambiguity visible", () => {
   assert.equal(c[0].card.id, "amex-platinum");
   assert.deepEqual(matchOcrText("hello world", db.cards), []);
 });
+
+test("the owner's own wallet gives sensible answers", () => {
+  const owned = pick("amazon-prime-visa", "chase-freedom-unlimited", "chase-sapphire-preferred", "capital-one-quicksilver", "united-explorer", "capital-one-savorone");
+  assert.ok(["chase-sapphire-preferred", "united-explorer"].includes(answer("rent a car", owned, playbooks).sections[0].winner.id));
+  assert.equal(answer("buying on amazon", owned, playbooks).sections[0].winner.id, "amazon-prime-visa");
+  assert.equal(answer("restaurant dinner", owned, playbooks).sections[0].winner.id, "chase-sapphire-preferred");
+});
