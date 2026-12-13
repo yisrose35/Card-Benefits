@@ -1,0 +1,1044 @@
+{
+  "schema": 1,
+  "updated": "2026-12-13",
+  "note": "Seed data written from general knowledge, NOT yet verified against issuer pages. The weekly updater (scripts/update_benefits.mjs) replaces each card with researched, sourced data and stamps it 'verified'. Always confirm in the card's Guide to Benefits before relying on a claim.",
+  "cards": [
+    {
+      "id": "chase-sapphire-preferred",
+      "name": "Chase Sapphire Preferred",
+      "issuer": "Chase",
+      "network": "Visa",
+      "annual_fee": 95,
+      "points_value_cpp": 1.5,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "sapphire preferred",
+        "csp",
+        "chase preferred"
+      ],
+      "earn": {
+        "flights_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "hotels_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "car_rental_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "dining": {
+          "rate": 3
+        },
+        "groceries": {
+          "rate": 3,
+          "note": "online groceries only; excludes Walmart, Target, wholesale clubs"
+        },
+        "streaming": {
+          "rate": 3
+        },
+        "travel": {
+          "rate": 2,
+          "note": "other travel purchases"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Primary rental car collision damage waiver",
+          "detail": "Covers theft and collision damage to the rental, paying BEFORE your personal auto insurance. You must decline the rental company's CDW and charge the whole rental to the card. Typically limited to ~31 days; no liability coverage; some vehicles and countries excluded.",
+          "strength": 5
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip cancellation / interruption insurance",
+          "detail": "Reimburses prepaid, non-refundable trip costs for covered reasons, up to about $10,000 per person and $20,000 per trip, when the trip was paid with the card.",
+          "strength": 4
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip delay reimbursement",
+          "detail": "Up to about $500 per ticket for meals and lodging when a common carrier delay exceeds 12 hours (or requires an overnight stay).",
+          "strength": 3
+        },
+        {
+          "category": "baggage",
+          "title": "Baggage delay and lost luggage",
+          "detail": "Baggage delay up to about $100/day for 5 days after a 6-hour delay; lost or damaged luggage covered up to about $3,000 per passenger.",
+          "strength": 3
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee on purchases made abroad or in foreign currency.",
+          "strength": 4
+        },
+        {
+          "category": "hotels",
+          "title": "Annual hotel credit",
+          "detail": "Statement credit (about $50/yr) for hotel stays booked through Chase Travel.",
+          "strength": 2
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase protection",
+          "detail": "Covers damage or theft of new purchases for 120 days, up to about $500 per claim and $50,000 per account.",
+          "strength": 3
+        },
+        {
+          "category": "extended_warranty",
+          "title": "Extended warranty",
+          "detail": "Adds one year to eligible manufacturer warranties of 3 years or less.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "car_rental",
+          "text": "Book the rental with this card, decline the agency's CDW, and pay in full with it. It is primary, so a claim usually never touches your own car insurance."
+        },
+        {
+          "category": "hotels",
+          "text": "Book hotels through Chase Travel to earn 5x and use the annual hotel credit; or transfer points to Hyatt for higher value on direct stays."
+        },
+        {
+          "category": "flights",
+          "text": "Transfer points to an airline partner (e.g. United, Southwest, Air Canada) for flights; otherwise portal redemptions are worth ~1.25x-1.5x."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "chase-sapphire-reserve",
+      "name": "Chase Sapphire Reserve",
+      "issuer": "Chase",
+      "network": "Visa",
+      "annual_fee": 795,
+      "points_value_cpp": 1.5,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "sapphire reserve",
+        "csr",
+        "chase reserve"
+      ],
+      "earn": {
+        "flights_portal": {
+          "rate": 8,
+          "note": "via Chase Travel"
+        },
+        "hotels_portal": {
+          "rate": 8,
+          "note": "via Chase Travel"
+        },
+        "car_rental_portal": {
+          "rate": 8,
+          "note": "via Chase Travel"
+        },
+        "flights": {
+          "rate": 4,
+          "note": "booked direct with the airline"
+        },
+        "hotels": {
+          "rate": 4,
+          "note": "booked direct with the hotel"
+        },
+        "dining": {
+          "rate": 3
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Primary rental car collision damage waiver",
+          "detail": "Primary coverage for theft and collision damage to the rental when you decline the agency's CDW and pay the full rental with the card. No liability coverage; some vehicles/countries excluded.",
+          "strength": 5
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip cancellation / interruption insurance",
+          "detail": "Reimburses prepaid, non-refundable trip costs for covered reasons (about $10,000 per person / $20,000 per trip).",
+          "strength": 4
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip delay reimbursement",
+          "detail": "Up to about $500 per ticket after a delay of 6+ hours (or overnight).",
+          "strength": 4
+        },
+        {
+          "category": "baggage",
+          "title": "Baggage delay and lost luggage",
+          "detail": "Baggage delay reimbursement and lost/damaged luggage cover up to about $3,000 per passenger.",
+          "strength": 3
+        },
+        {
+          "category": "trip_protection",
+          "title": "Emergency evacuation and transportation",
+          "detail": "Up to about $100,000 of emergency evacuation/transport cover on trips paid with the card.",
+          "strength": 3
+        },
+        {
+          "category": "lounge",
+          "title": "Airport lounge access",
+          "detail": "Chase Sapphire Lounges plus Priority Pass Select membership for the cardholder.",
+          "strength": 5
+        },
+        {
+          "category": "flights",
+          "title": "Annual travel credit",
+          "detail": "About $300 per year of statement credit on travel purchases.",
+          "strength": 4
+        },
+        {
+          "category": "hotels",
+          "title": "Hotel credit (The Edit)",
+          "detail": "Annual credit for prepaid stays booked through Chase's curated hotel collection.",
+          "strength": 3
+        },
+        {
+          "category": "global_entry",
+          "title": "Global Entry / TSA PreCheck / NEXUS credit",
+          "detail": "Statement credit of about $120 every four years.",
+          "strength": 4
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee on purchases abroad or in foreign currency.",
+          "strength": 4
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase protection and extended warranty",
+          "detail": "120-day purchase protection and +1 year extended warranty on eligible items.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "car_rental",
+          "text": "Pay the entire rental with this card and decline the agency CDW. Primary coverage means your own insurer is not involved."
+        },
+        {
+          "category": "flights",
+          "text": "Use the travel credit on the first airfare/hotel purchases of the year, and enter lounges with Sapphire Lounge / Priority Pass."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "amex-platinum",
+      "name": "American Express Platinum",
+      "issuer": "American Express",
+      "network": "Amex",
+      "annual_fee": 895,
+      "points_value_cpp": 1.5,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "amex platinum",
+        "platinum card",
+        "amex plat",
+        "the plat"
+      ],
+      "earn": {
+        "flights": {
+          "rate": 5,
+          "note": "booked direct with airlines (up to $500k/yr) or via Amex Travel"
+        },
+        "hotels_portal": {
+          "rate": 5,
+          "note": "prepaid via Amex Travel"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Premium Car Rental Protection (paid, per rental)",
+          "detail": "Primary theft/damage coverage for a flat fee of roughly $20-$25 per rental (not per day) once you enroll the card; it covers the rental, not liability. Not free, but cheap and primary, and good in many countries.",
+          "strength": 4
+        },
+        {
+          "category": "car_rental",
+          "title": "Elite status with Hertz, Avis, National",
+          "detail": "Complimentary Hertz President's Circle, Avis Preferred Plus and National Executive status (enrollment required): skip the counter and get upgrades.",
+          "strength": 3
+        },
+        {
+          "category": "lounge",
+          "title": "Centurion Lounges, Priority Pass, Delta Sky Club",
+          "detail": "Broadest lounge access of any consumer card (Delta Sky Club limited to Delta flights and visit caps).",
+          "strength": 5
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip delay and trip cancellation/interruption",
+          "detail": "Trip delay up to about $500 after a 6+ hour delay; trip cancellation/interruption up to about $10,000 per trip when the trip is paid with the card.",
+          "strength": 4
+        },
+        {
+          "category": "baggage",
+          "title": "Baggage insurance plan",
+          "detail": "Covers lost, damaged or stolen carry-on and checked bags on trips paid with the card.",
+          "strength": 3
+        },
+        {
+          "category": "flights",
+          "title": "Airline fee credit and travel credits",
+          "detail": "Annual airline incidental-fee credit (about $200) and hotel credits through Fine Hotels + Resorts / Hotel Collection.",
+          "strength": 4
+        },
+        {
+          "category": "hotels",
+          "title": "Fine Hotels + Resorts and Hotel Collection perks",
+          "detail": "Room upgrade when available, daily breakfast for two, late checkout and a property credit on eligible bookings.",
+          "strength": 5
+        },
+        {
+          "category": "global_entry",
+          "title": "Global Entry / TSA PreCheck credit",
+          "detail": "Statement credit for Global Entry (~$120) or TSA PreCheck (~$85).",
+          "strength": 4
+        },
+        {
+          "category": "cell_phone",
+          "title": "Cell phone protection",
+          "detail": "Up to about $800 per claim when you pay the monthly phone bill with the card (deductible applies, claim cap per year).",
+          "strength": 4
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee on purchases abroad.",
+          "strength": 4
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase protection, return protection, extended warranty",
+          "detail": "Purchase protection (about 90 days), return protection and extra warranty time on eligible items.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "car_rental",
+          "text": "Enroll in Premium Car Rental Protection once for the card, then each rental costs a flat ~$20-$25 for primary coverage. Also activate the free Hertz/Avis/National elite status in your Amex benefits page."
+        },
+        {
+          "category": "flights",
+          "text": "Book flights direct with the airline for 5x, and use the airline fee credit for bags and seats."
+        },
+        {
+          "category": "hotels",
+          "text": "Book Fine Hotels + Resorts through Amex Travel for breakfast, upgrades and a credit on top of the 5x."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "amex-gold",
+      "name": "American Express Gold",
+      "issuer": "American Express",
+      "network": "Amex",
+      "annual_fee": 325,
+      "points_value_cpp": 1.5,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "amex gold",
+        "gold card"
+      ],
+      "earn": {
+        "dining": {
+          "rate": 4,
+          "note": "restaurants worldwide, incl. takeout, up to $50k/yr"
+        },
+        "groceries": {
+          "rate": 4,
+          "note": "US supermarkets, up to $25k/yr; not superstores or wholesale clubs"
+        },
+        "flights": {
+          "rate": 3,
+          "note": "booked direct or via Amex Travel"
+        },
+        "hotels_portal": {
+          "rate": 2,
+          "note": "prepaid via Amex Travel"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Car rental loss and damage insurance (secondary)",
+          "detail": "Free secondary coverage for theft/damage to a rental when you decline the agency's CDW. Pays only what your personal auto insurance does not, and you must activate/enroll for it where required.",
+          "strength": 3
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip delay insurance",
+          "detail": "Up to about $300 per trip after a 6+ hour delay.",
+          "strength": 2
+        },
+        {
+          "category": "dining",
+          "title": "Dining and Uber credits",
+          "detail": "Monthly credits at select restaurants/delivery partners and Uber Cash (enrollment required).",
+          "strength": 3
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee on purchases abroad.",
+          "strength": 4
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase protection and extended warranty",
+          "detail": "Purchase protection and one extra year on eligible warranties.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "dining",
+          "text": "Use Gold for every restaurant abroad and at home (4x), and enroll the monthly dining credits so they get used."
+        },
+        {
+          "category": "groceries",
+          "text": "Use Gold at US supermarkets (4x) up to the annual cap; use another card for warehouse clubs and superstores."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "capital-one-venture-x",
+      "name": "Capital One Venture X",
+      "issuer": "Capital One",
+      "network": "Visa",
+      "annual_fee": 395,
+      "points_value_cpp": 1.5,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "venture x",
+        "capital one venture x",
+        "vx"
+      ],
+      "earn": {
+        "hotels_portal": {
+          "rate": 10,
+          "note": "via Capital One Travel"
+        },
+        "car_rental_portal": {
+          "rate": 10,
+          "note": "via Capital One Travel"
+        },
+        "flights_portal": {
+          "rate": 5,
+          "note": "via Capital One Travel"
+        },
+        "other": {
+          "rate": 2
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Primary rental car coverage",
+          "detail": "Primary collision damage/theft coverage for the rental when you decline the agency CDW and pay with the card. Excludes liability; vehicle and country limits apply.",
+          "strength": 5
+        },
+        {
+          "category": "flights",
+          "title": "Annual travel credit and anniversary miles",
+          "detail": "About $300/yr credit for bookings in Capital One Travel plus a bonus of about 10,000 miles every anniversary.",
+          "strength": 4
+        },
+        {
+          "category": "lounge",
+          "title": "Capital One Lounges and Priority Pass",
+          "detail": "Access to Capital One Lounges and the Priority Pass network.",
+          "strength": 4
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip delay and trip cancellation/interruption",
+          "detail": "Reimbursement for delays (about $500 after a 6+ hour delay) and trip cancellation/interruption when the trip is paid with the card.",
+          "strength": 3
+        },
+        {
+          "category": "baggage",
+          "title": "Lost luggage reimbursement",
+          "detail": "Reimburses lost or damaged luggage on trips paid with the card.",
+          "strength": 3
+        },
+        {
+          "category": "cell_phone",
+          "title": "Cell phone protection",
+          "detail": "Covers damaged or stolen phones when the monthly bill is paid with the card (deductible applies).",
+          "strength": 3
+        },
+        {
+          "category": "global_entry",
+          "title": "Global Entry / TSA PreCheck credit",
+          "detail": "Statement credit for Global Entry or TSA PreCheck.",
+          "strength": 4
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee abroad.",
+          "strength": 4
+        },
+        {
+          "category": "extended_warranty",
+          "title": "Extended warranty",
+          "detail": "Extends eligible manufacturer warranties.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "car_rental",
+          "text": "Book rental cars through Capital One Travel for 10x and primary coverage, or rent directly and still pay with the card to keep the coverage."
+        },
+        {
+          "category": "hotels",
+          "text": "Apply the annual travel credit to a hotel or car booking in the portal before it expires."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "citi-strata-premier",
+      "name": "Citi Strata Premier",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "annual_fee": 95,
+      "points_value_cpp": 1.5,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "strata premier",
+        "citi premier",
+        "thank you premier"
+      ],
+      "earn": {
+        "hotels_portal": {
+          "rate": 10,
+          "note": "hotels, car rentals and attractions via Citi Travel"
+        },
+        "car_rental_portal": {
+          "rate": 10,
+          "note": "via Citi Travel"
+        },
+        "flights": {
+          "rate": 3,
+          "note": "air travel"
+        },
+        "hotels": {
+          "rate": 3
+        },
+        "dining": {
+          "rate": 3
+        },
+        "groceries": {
+          "rate": 3,
+          "note": "supermarkets"
+        },
+        "gas": {
+          "rate": 3,
+          "note": "gas and EV charging"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "hotels",
+          "title": "Annual hotel benefit",
+          "detail": "About $100 off a single hotel stay of $500+ booked through Citi Travel.",
+          "strength": 3
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee abroad.",
+          "strength": 4
+        }
+      ],
+      "plays": [
+        {
+          "category": "flights",
+          "text": "Citi ThankYou points transfer to airline partners; confirm current partners and trip-protection coverage in the benefits guide, as Citi has trimmed travel insurance on several cards."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "citi-double-cash",
+      "name": "Citi Double Cash",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "annual_fee": 0,
+      "points_value_cpp": 1,
+      "foreign_fee_pct": 3,
+      "aliases": [
+        "double cash",
+        "citi double"
+      ],
+      "earn": {
+        "other": {
+          "rate": 2,
+          "note": "1% when you buy + 1% when you pay"
+        }
+      },
+      "benefits": [],
+      "plays": [
+        {
+          "category": "other",
+          "text": "A simple 2% default for purchases no other card bonuses. Avoid it abroad (3% foreign transaction fee)."
+        }
+      ],
+      "sources": [],
+      "verified": null,
+      "reward_unit": "cash"
+    },
+    {
+      "id": "chase-freedom-unlimited",
+      "name": "Chase Freedom Unlimited",
+      "issuer": "Chase",
+      "network": "Visa",
+      "annual_fee": 0,
+      "points_value_cpp": 1.25,
+      "foreign_fee_pct": 3,
+      "aliases": [
+        "freedom unlimited",
+        "cfu"
+      ],
+      "earn": {
+        "flights_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "hotels_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "car_rental_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "dining": {
+          "rate": 3
+        },
+        "other": {
+          "rate": 1.5
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Secondary rental car coverage",
+          "detail": "Secondary collision damage waiver: pays only what your personal auto insurance does not. Decline the agency CDW and pay with the card.",
+          "strength": 3
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase protection and extended warranty",
+          "detail": "120-day purchase protection and +1 year extended warranty on eligible items.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "other",
+          "text": "Pairs with a Sapphire card: Freedom points can be combined with Sapphire points for better transfer value."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "chase-freedom-flex",
+      "name": "Chase Freedom Flex",
+      "issuer": "Chase",
+      "network": "Mastercard",
+      "annual_fee": 0,
+      "points_value_cpp": 1.25,
+      "foreign_fee_pct": 3,
+      "aliases": [
+        "freedom flex",
+        "cff"
+      ],
+      "earn": {
+        "flights_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "hotels_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "car_rental_portal": {
+          "rate": 5,
+          "note": "via Chase Travel"
+        },
+        "dining": {
+          "rate": 3
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Secondary rental car coverage",
+          "detail": "Secondary coverage for theft/damage to the rental when you decline the agency CDW and pay with the card.",
+          "strength": 3
+        },
+        {
+          "category": "cell_phone",
+          "title": "Cell phone protection",
+          "detail": "Covers damage or theft of your phone when the monthly bill is paid with the card (deductible applies).",
+          "strength": 4
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase protection and extended warranty",
+          "detail": "Purchase protection and one extra year on eligible warranties.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "cell_phone",
+          "text": "Pay your monthly phone bill with this card to activate cell phone protection."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "wells-fargo-autograph",
+      "name": "Wells Fargo Autograph",
+      "issuer": "Wells Fargo",
+      "network": "Visa",
+      "annual_fee": 0,
+      "points_value_cpp": 1,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "autograph",
+        "wf autograph"
+      ],
+      "earn": {
+        "dining": {
+          "rate": 3
+        },
+        "travel": {
+          "rate": 3,
+          "note": "flights, hotels, transit, car rentals"
+        },
+        "gas": {
+          "rate": 3
+        },
+        "transit": {
+          "rate": 3
+        },
+        "streaming": {
+          "rate": 3
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "cell_phone",
+          "title": "Cell phone protection",
+          "detail": "Covers damaged or stolen phones when the monthly bill is paid with the card (deductible applies).",
+          "strength": 3
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee abroad.",
+          "strength": 4
+        }
+      ],
+      "plays": [
+        {
+          "category": "dining",
+          "text": "A no-fee 3x on dining, gas, transit and travel; a good everyday card that also works abroad."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "bilt-mastercard",
+      "name": "Bilt Mastercard",
+      "issuer": "Cardless / Bilt",
+      "network": "Mastercard",
+      "annual_fee": 0,
+      "points_value_cpp": 1.5,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "bilt",
+        "bilt card"
+      ],
+      "earn": {
+        "dining": {
+          "rate": 3
+        },
+        "travel": {
+          "rate": 2,
+          "note": "when booked directly"
+        },
+        "rent": {
+          "rate": 1,
+          "note": "rent with no fee, up to the annual cap"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "cell_phone",
+          "title": "Cell phone protection",
+          "detail": "Covers damaged or stolen phones when the monthly bill is paid with the card.",
+          "strength": 3
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee abroad.",
+          "strength": 4
+        }
+      ],
+      "plays": [
+        {
+          "category": "dining",
+          "text": "3x dining with no annual fee, and points transfer to many airline and hotel partners."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "amex-blue-cash-preferred",
+      "name": "Amex Blue Cash Preferred",
+      "issuer": "American Express",
+      "network": "Amex",
+      "annual_fee": 95,
+      "points_value_cpp": 1,
+      "foreign_fee_pct": 2.7,
+      "aliases": [
+        "blue cash preferred",
+        "bcp"
+      ],
+      "earn": {
+        "groceries": {
+          "rate": 6,
+          "note": "US supermarkets, up to $6,000/yr; not superstores or wholesale clubs"
+        },
+        "streaming": {
+          "rate": 6,
+          "note": "select US streaming"
+        },
+        "transit": {
+          "rate": 3,
+          "note": "rideshare, parking, tolls, trains, buses"
+        },
+        "gas": {
+          "rate": 3,
+          "note": "US gas stations"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Car rental loss and damage insurance (secondary)",
+          "detail": "Secondary coverage for theft/damage to the rental when you decline the agency CDW and pay with the card.",
+          "strength": 3
+        },
+        {
+          "category": "purchase_protection",
+          "title": "Purchase and return protection",
+          "detail": "Purchase protection and return protection on eligible items.",
+          "strength": 3
+        }
+      ],
+      "plays": [
+        {
+          "category": "groceries",
+          "text": "Use for US supermarket spend up to the annual cap; use a different card for stores outside the US (2.7% foreign fee)."
+        }
+      ],
+      "sources": [],
+      "verified": null,
+      "reward_unit": "cash"
+    },
+    {
+      "id": "united-explorer",
+      "name": "United Explorer Card",
+      "issuer": "Chase",
+      "network": "Visa",
+      "annual_fee": 150,
+      "points_value_cpp": 1.3,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "united explorer",
+        "united card"
+      ],
+      "earn": {
+        "flights": {
+          "rate": 2,
+          "note": "United purchases"
+        },
+        "hotels": {
+          "rate": 2,
+          "note": "booked direct"
+        },
+        "dining": {
+          "rate": 2
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Primary rental car collision damage waiver",
+          "detail": "Primary theft/collision coverage when you decline the agency CDW and pay with the card. No liability coverage; exclusions apply.",
+          "strength": 5
+        },
+        {
+          "category": "flights",
+          "title": "Free first checked bag and priority boarding",
+          "detail": "Free first checked bag for you and a companion on United flights, plus priority boarding.",
+          "strength": 4
+        },
+        {
+          "category": "lounge",
+          "title": "United Club one-time passes",
+          "detail": "A small number of United Club one-time passes each year.",
+          "strength": 3
+        },
+        {
+          "category": "trip_protection",
+          "title": "Trip delay reimbursement",
+          "detail": "Up to about $500 per ticket after a 12+ hour delay.",
+          "strength": 3
+        },
+        {
+          "category": "baggage",
+          "title": "Baggage delay insurance",
+          "detail": "Reimbursement for essentials when checked bags are delayed 6+ hours.",
+          "strength": 3
+        },
+        {
+          "category": "global_entry",
+          "title": "Global Entry / TSA PreCheck credit",
+          "detail": "Statement credit of about $120 every four years.",
+          "strength": 4
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee abroad.",
+          "strength": 4
+        }
+      ],
+      "plays": [
+        {
+          "category": "flights",
+          "text": "On United flights, pay with this card for the free checked bag and priority boarding and 2x miles."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    },
+    {
+      "id": "delta-skymiles-gold",
+      "name": "Delta SkyMiles Gold (Amex)",
+      "issuer": "American Express",
+      "network": "Amex",
+      "annual_fee": 150,
+      "points_value_cpp": 1.2,
+      "foreign_fee_pct": 0,
+      "aliases": [
+        "delta gold",
+        "skymiles gold",
+        "delta amex"
+      ],
+      "earn": {
+        "flights": {
+          "rate": 2,
+          "note": "Delta purchases"
+        },
+        "dining": {
+          "rate": 2
+        },
+        "groceries": {
+          "rate": 2,
+          "note": "US supermarkets"
+        },
+        "other": {
+          "rate": 1
+        }
+      },
+      "benefits": [
+        {
+          "category": "car_rental",
+          "title": "Car rental loss and damage insurance (secondary)",
+          "detail": "Secondary coverage for theft/damage to the rental when you decline the agency CDW and pay with the card.",
+          "strength": 3
+        },
+        {
+          "category": "flights",
+          "title": "Free first checked bag and priority boarding",
+          "detail": "First checked bag free on Delta flights for you and up to 8 companions on the reservation; priority boarding.",
+          "strength": 4
+        },
+        {
+          "category": "foreign_fees",
+          "title": "No foreign transaction fees",
+          "detail": "No fee abroad.",
+          "strength": 4
+        }
+      ],
+      "plays": [
+        {
+          "category": "flights",
+          "text": "Buy Delta tickets with this card for the free checked bag and 2x miles."
+        }
+      ],
+      "sources": [],
+      "verified": null
+    }
+  ]
+}

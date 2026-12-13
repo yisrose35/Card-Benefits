@@ -1,0 +1,13 @@
+{
+  "name": "card-benefits",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs && node --test tests/*.test.mjs",
+    "update": "node scripts/update_benefits.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  }
+}

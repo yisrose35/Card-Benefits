@@ -1,0 +1,4 @@
+# One card per line. The weekly updater researches any card listed here that is
+# not yet in data/cards.json, adds it, then you can delete the line.
+# Example:
+# Capital One Savor

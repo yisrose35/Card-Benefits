@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "note": "Generic, card-independent tips per situation. The updater may extend these.",
+  "intents": {
+    "car_rental": [
+      "Decline the rental company's collision/loss damage waiver (CDW/LDW). Accepting it can void your card's coverage.",
+      "Charge the ENTIRE rental, and any extension, to the same card. Do not split payment or use points for part of it unless your card's guide allows it.",
+      "Primary coverage pays first. Secondary coverage only pays what your own auto insurance does not, so a claim can still touch your own policy and premiums.",
+      "Card coverage protects the rental car (damage/theft/loss of use). It does not include liability or injuries to others. Check your own auto policy or buy supplemental liability if you don't have it.",
+      "Common exclusions: luxury/exotic cars, large vans and trucks, antiques, rentals longer than about 15-31 days, and some countries (Ireland, Israel and Jamaica are frequently excluded). Check the destination in the benefit guide.",
+      "Photograph the car before and after, keep the rental agreement and final receipt, and file claims quickly. Deadlines are often 30-60 days.",
+      "Join the rental company's free loyalty program before you book, as it lets you skip the counter and often the upsell pitch."
+    ],
+    "flights": [
+      "Trip delay, cancellation and baggage coverage normally require the fare (or most of it) to be paid with the card.",
+      "Compare the card's travel portal with booking direct: portal bookings can earn more points but may limit changes and airline status credit.",
+      "Check whether your card gives a free checked bag or statement credit for that airline before buying a bag at the airport."
+    ],
+    "hotels": [
+      "Booking through a card's travel portal usually earns the highest rate, but you may not earn hotel points or elite night credit. Booking direct earns hotel points and recognises elite status.",
+      "Look for hotel-specific credits or elite status included with the card, and use them before they expire."
+    ],
+    "trip_insurance": [
+      "Trip protection only applies to covered reasons (illness, severe weather, carrier cancellation). 'Change of mind' is not covered.",
+      "Pay for the trip with the card BEFORE anything goes wrong and keep receipts for any delay expense. You usually must claim within 60-90 days.",
+      "If a flight is delayed, buy essentials and save every receipt. Reimbursement is for reasonable costs, not for tickets already refunded."
+    ],
+    "dining": [
+      "A dining multiplier usually includes takeout and often delivery, but not always. Check how the card treats delivery apps.",
+      "Look for monthly dining credits you must enroll in, and add the card to those partners."
+    ],
+    "groceries": [
+      "Grocery multipliers usually exclude superstores (Walmart, Target) and wholesale clubs (Costco, Sam's), so check the merchant category.",
+      "Many grocery bonuses have an annual spending cap, so rotate to another card after you pass it."
+    ],
+    "gas": [
+      "Gas bonuses usually exclude wholesale-club and superstore pumps. Pay at the pump or inside with the same card."
+    ],
+    "transit": [
+      "Transit often includes rideshare, parking, tolls and trains. Confirm that your specific rideshare app is included."
+    ],
+    "lounge": [
+      "Lounge access often comes with guest limits or fees, and some lounges restrict entry when crowded. Check the terminal's lounge list and your card's visit rules before travelling."
+    ],
+    "foreign": [
+      "If a payment screen offers to charge you in dollars, choose the local currency, because dynamic currency conversion adds a hidden markup.",
+      "Use a no-foreign-transaction-fee card for everything abroad. A 3% fee adds up quickly.",
+      "Bring a backup card in case one is declined for a fraud alert; tell the issuer you are travelling if the app asks."
+    ],
+    "purchases": [
+      "Purchase protection and extended warranty need the item to be bought with the card. Keep the receipt and the manufacturer warranty.",
+      "Claims often have a short deadline from the date of loss, so start the claim right away."
+    ],
+    "cell_phone": [
+      "Cell phone protection normally requires paying your monthly phone bill with the card. Check that the bill is set to charge it before you need to claim."
+    ],
+    "streaming": [
+      "Some streaming bonuses cover only certain services. Check your card's list before assuming a subscription qualifies."
+    ],
+    "online": [
+      "Check whether the card's online-shopping bonus covers the retailer (Amazon is sometimes excluded or has its own card)."
+    ],
+    "global_entry": [
+      "The credit is usually reimbursed after you pay the application fee with the card. Pay with that exact card and keep the receipt."
+    ],
+    "general": [
+      "When no category bonus applies, use the card with the best flat rate that also fits your goals (points vs. cash back)."
+    ]
+  }
+}

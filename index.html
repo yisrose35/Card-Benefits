@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Card Benefits">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <title>Card Benefits</title>
+</head>
+<body>
+  <div id="update-bar" class="update-bar" hidden>
+    <span>A new version is ready.</span>
+    <button id="update-reload" type="button">Refresh</button>
+  </div>
+
+  <header class="top">
+    <span class="brand">Card Benefits</span>
+    <span id="top-count" class="count"></span>
+  </header>
+
+  <main>
+    <!-- ASK -->
+    <section id="tab-ask" class="tab" aria-label="Ask">
+      <div id="empty" class="empty">
+        <h1>Which card should I use?</h1>
+        <p>Tell me what you’re about to buy or book.</p>
+        <div id="chips" class="chips"></div>
+      </div>
+      <div id="chat" class="chat" aria-live="polite"></div>
+      <div class="composer">
+        <form id="ask-form" class="ask-form" autocomplete="off">
+          <input id="ask-input" type="text" enterkeyhint="send" placeholder="Renting a car in Italy…" aria-label="Ask which card to use">
+          <button type="submit" aria-label="Send">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- WALLET -->
+    <section id="tab-wallet" class="tab" aria-label="My cards" hidden>
+      <h1 class="page">My cards</h1>
+      <button id="scan-btn" class="scan" type="button">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
+        Scan a card
+      </button>
+      <p class="caption center">Photograph the front of the card and cover the number.</p>
+      <input id="scan-input" type="file" accept="image/*" capture="environment" hidden>
+      <div id="scan-result" class="scan-result" hidden></div>
+
+      <h2>In my wallet</h2>
+      <div id="owned" class="group"></div>
+
+      <h2>Add a card</h2>
+      <input id="search" type="search" class="search" placeholder="Search" aria-label="Search cards">
+      <div id="catalogue" class="group"></div>
+      <p class="caption">Don’t see yours? Add its name to <a id="wanted-link" href="#" target="_blank" rel="noopener">this list</a> and the next weekly update will research it.</p>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="tab-settings" class="tab" aria-label="Settings" hidden>
+      <h1 class="page">Settings</h1>
+
+      <h2>Benefit data</h2>
+      <div id="data-info" class="group pad"></div>
+      <button id="check-update" class="btn block" type="button">Check for updates</button>
+      <div id="changelog" class="group pad"></div>
+
+      <h2>Claude <span class="opt">optional</span></h2>
+      <div class="group pad">
+        <p class="caption flush">Everything works on your phone without this. Adding a key lets you ask free-form questions and makes card photos more accurate. The key stays on this device.</p>
+        <label for="api-key">API key</label>
+        <input id="api-key" type="password" autocomplete="off" placeholder="sk-ant-…">
+        <label for="model">Model</label>
+        <input id="model" type="text" placeholder="claude-opus-5-5">
+        <button id="save-settings" class="btn primary block" type="button">Save</button>
+      </div>
+
+      <h2>Install</h2>
+      <div class="group pad"><p class="caption flush">iPhone: Share, then Add to Home Screen. Android: menu, then Install app. It then opens like any other app and keeps itself up to date.</p></div>
+
+      <h2>Privacy</h2>
+      <div class="group pad">
+        <p class="caption flush">Your wallet is stored only on this device. It holds card names, never card numbers.</p>
+        <button id="reset" class="btn danger block" type="button">Clear wallet and settings</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabs" aria-label="Sections">
+    <button data-tab="ask" class="on" type="button">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Ask
+    </button>
+    <button data-tab="wallet" type="button">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg>My cards
+    </button>
+    <button data-tab="settings" type="button">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5h0a1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings
+    </button>
+  </nav>
+
+  <script type="module" src="app.js?v=3"></script>
+</body>
+</html>
